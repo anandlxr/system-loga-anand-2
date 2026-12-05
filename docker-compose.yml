@@ -1,0 +1,17 @@
+services:
+  sentinel:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SENTINEL_DB: /data/sentinel.db
+      DATABASE_URL: ${DATABASE_URL:-}
+      # Optional: set AI_GATEWAY_API_KEY in your shell or .env to enable LLM-assisted RCA
+      AI_GATEWAY_API_KEY: ${AI_GATEWAY_API_KEY:-}
+      AI_GATEWAY_BASE_URL: ${AI_GATEWAY_BASE_URL:-https://ai-gateway.vercel.sh/v1}
+      OPENAI_MODEL: ${OPENAI_MODEL:-google/gemini-2.5-flash-lite}
+    volumes:
+      - sentinel-data:/data
+    restart: unless-stopped
+volumes:
+  sentinel-data:

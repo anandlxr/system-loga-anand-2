@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Sentinel | Autonomous Operations</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">S</span><div><b>PROJECT SENTINEL</b><small>AI AUTONOMOUS OPERATIONS</small></div></div><div class="live"><i></i> DEMO ENVIRONMENT</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">OPERATIONS CONTROL CENTER</p><h1>Infrastructure health,<br><em>under intelligent control.</em></h1><p class="sub">Detect anomalies. Investigate causes. Recover safely. Verify the outcome.</p></div><div class="hero-right"><div class="ring">AI<br><b>OPS</b></div></div></section>
+<section class="toolbar"><div><b>System overview</b><small id="updated">Updating…</small></div><div class="actions"><button class="danger" onclick="simulate()">Simulate failure</button><button class="ghost" onclick="resetMetrics()">Reset metrics</button><button class="primary" onclick="scan()">Scan & diagnose</button></div></section>
+<section class="cards">
+<div class="card"><span>Service status</span><strong id="status" class="healthy">HEALTHY</strong><small>demo-web-service</small></div>
+<div class="card"><span>CPU utilization</span><strong id="cpu">—</strong><div class="bar"><i id="cpuBar"></i></div></div>
+<div class="card"><span>Memory utilization</span><strong id="memory">—</strong><div class="bar"><i id="memoryBar"></i></div></div>
+<div class="card"><span>Response latency</span><strong id="latency">—</strong><small>milliseconds</small></div>
+<div class="card"><span>Error rate</span><strong id="errors">—</strong><small>percentage</small></div>
+<div class="card"><span>Active incidents</span><strong id="active">0</strong><small>requiring attention</small></div>
+</section>
+<section class="main-grid">
+<div class="panel"><div class="panel-head"><div><p class="eyebrow">INCIDENT MANAGEMENT</p><h2>Incident queue</h2></div><span class="tag">LIVE DATA</span></div><div id="incidents" class="incident-list"><p class="muted">No incidents yet.</p></div></div>
+<div class="panel"><div class="panel-head"><div><p class="eyebrow">INTELLIGENCE</p><h2>AI diagnosis</h2></div><span class="spark">✦</span></div><div id="diagnosis" class="diagnosis"><p class="muted">Run a scan to investigate the current system state.</p></div></div>
+</section>
+<section class="panel audit"><div class="panel-head"><div><p class="eyebrow">TRACEABILITY</p><h2>Recovery audit trail</h2></div></div><div id="audit" class="audit-list"><p class="muted">No actions recorded.</p></div></section>
+<footer>PROJECT SENTINEL · TRIVORA 2026 · Safe simulated recovery prototype</footer>
+</main>
+<div id="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body></html>

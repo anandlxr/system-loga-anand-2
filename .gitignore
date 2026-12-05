@@ -1,0 +1,13 @@
+# Python environments
+.venv/
+venv/
+
+# Local secrets
+.env
+.env.local
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.neon
